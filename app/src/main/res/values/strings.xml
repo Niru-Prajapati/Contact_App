@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Our Contact</string>
+    <string name="Login_here">Login Here</string>
+    <string-array name="country">
+        <item>Nepal</item>
+        <item>Korea</item>
+        <item>Japan</item>
+    </string-array>
+
+    <string name="welcome_message">Welcome</string>
+</resources>
