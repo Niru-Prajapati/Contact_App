@@ -12,7 +12,25 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Contact">
         <activity
-            android:name=".HomePage"
+            android:name=".ContactDetail"
+            android:exported="false" />
+        <activity
+            android:name=".AppExecutor"
+            android:exported="false" />
+        <activity
+            android:name=".model.Contact"
+            android:exported="false" />
+        <activity
+            android:name=".model.AppExecutor"
+            android:exported="false" />
+        <activity
+            android:name="database.DBHelper"
+            android:exported="false" />
+        <activity
+            android:name="adapter.ContactAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".AddEditContact"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
