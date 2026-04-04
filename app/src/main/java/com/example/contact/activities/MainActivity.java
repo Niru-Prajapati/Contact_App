@@ -1,4 +1,4 @@
-package com.example.contact;
+package com.example.contact.activities;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -12,6 +12,7 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.contact.AppExecutor;
 import com.example.contact.R;
 import com.example.contact.adapter.ContactAdapter;
 import com.example.contact.database.DBHelper;
@@ -89,14 +90,14 @@ public class MainActivity extends AppCompatActivity implements ContactAdapter.On
     @Override
     public void onContactClick(Contact contact) {
         Intent intent = new Intent(MainActivity.this, ContactDetail.class);
-        intent.putExtra("contact_id", contact.getId());
+        intent.putExtra("contactid", contact.getId());
         startActivity(intent);
     }
 
     @Override
     public void onEditClick(Contact contact) {
         Intent intent = new Intent(MainActivity.this, AddEditContact.class);
-        intent.putExtra("contact_id", contact.getId());
+        intent.putExtra("contactid", contact.getId());
         startActivity(intent);
     }
 

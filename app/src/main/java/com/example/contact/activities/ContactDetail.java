@@ -1,4 +1,4 @@
-package com.example.contact;
+package com.example.contact.activities;
 
 import android.content.Intent;
 import android.os.Bundle;

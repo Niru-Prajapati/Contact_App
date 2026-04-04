@@ -1,4 +1,4 @@
-package com.example.contact;
+package com.example.contact.activities;
 
 import android.os.Bundle;
 import android.text.TextUtils;
@@ -8,6 +8,8 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
 
+import com.example.contact.AppExecutor;
+import com.example.contact.R;
 import com.example.contact.database.DBHelper;
 import com.example.contact.model.Contact;
 import com.google.android.material.textfield.TextInputEditText;

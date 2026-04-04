@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Contact">
         <activity
-            android:name=".ContactDetail"
+            android:name=".activities.ContactDetail"
             android:exported="false" />
         <activity
             android:name=".AppExecutor"
@@ -24,16 +24,16 @@
             android:name=".model.AppExecutor"
             android:exported="false" />
         <activity
-            android:name="database.DBHelper"
+            android:name=".database.DBHelper"
             android:exported="false" />
         <activity
-            android:name="adapter.ContactAdapter"
+            android:name=".adapter.ContactAdapter"
             android:exported="false" />
         <activity
-            android:name=".AddEditContact"
+            android:name=".activities.AddEditContact"
             android:exported="false" />
         <activity
-            android:name=".MainActivity"
+            android:name=".activities.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
